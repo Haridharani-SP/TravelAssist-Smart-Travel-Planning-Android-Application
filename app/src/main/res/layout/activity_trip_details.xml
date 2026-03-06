@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#081F44">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Trip Details"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="25dp"/>
+
+        <!-- White Card Container -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:elevation="6dp">
+
+            <!-- Number of Days -->
+            <EditText
+                android:id="@+id/inputDays"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Number of Days"
+                android:textColor="#000000"
+                android:textColorHint="#9E9E9E"
+                android:inputType="number"
+                android:backgroundTint="#3B82F6"
+                android:padding="12dp"
+                android:layout_marginBottom="15dp"/>
+
+            <!-- Start Location -->
+            <EditText
+                android:id="@+id/inputStartLocation"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Start Location"
+                android:textColor="#000000"
+                android:textColorHint="#9E9E9E"
+                android:backgroundTint="#3B82F6"
+                android:padding="12dp"
+                android:layout_marginBottom="15dp"/>
+
+            <!-- Destination -->
+            <EditText
+                android:id="@+id/inputEndLocation"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Destination"
+                android:textColor="#000000"
+                android:textColorHint="#9E9E9E"
+                android:backgroundTint="#3B82F6"
+                android:padding="12dp"
+                android:layout_marginBottom="15dp"/>
+
+            <!-- Start Date -->
+            <EditText
+                android:id="@+id/inputStartDate"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Start Date (DD/MM/YYYY)"
+                android:textColor="#000000"
+                android:textColorHint="#9E9E9E"
+                android:backgroundTint="#3B82F6"
+                android:padding="12dp"
+                android:layout_marginBottom="15dp"/>
+
+            <!-- Note -->
+            <EditText
+                android:id="@+id/inputNote"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:hint="Reminder Note"
+                android:textColor="#000000"
+                android:textColorHint="#9E9E9E"
+                android:gravity="top"
+                android:backgroundTint="#3B82F6"
+                android:padding="12dp"
+                android:layout_marginBottom="25dp"/>
+
+            <!-- Button -->
+            <Button
+                android:id="@+id/btnSaveTripDetails"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="Save Trip + Reminder"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:background="#6D5BD0"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
